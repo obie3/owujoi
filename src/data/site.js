@@ -8,25 +8,25 @@ export const candidate = {
   constituencyShort: 'Ado · Okpokwu · Ogbadibo',
   state: 'Benue State',
   party: 'All Progressives Congress (APC)',
-  slogan: 'Ouwjoi',
+  slogan: 'Owujoi',
   sloganYear: '2027',
   sloganMeaning: 'It Is Our Time',
   sloganLanguage: 'Idoma',
   identity: 'The People’s Voice',
   ballotPosition: 'APC · Broom Symbol',
   electionDate: 'February 2027',
-  campaignEmail: 'campaign@ouwjoi2027.ng',
+  campaignEmail: 'campaign@Owujoi2027.ng',
   campaignPhone: '+234 800 000 0000',
   whatsapp: '2348000000000',
   hq: 'Campaign HQ, Okpoga, Benue State',
   socials: {
-    twitter: 'https://x.com/ouwjoi2027',
-    facebook: 'https://facebook.com/ouwjoi2027',
-    instagram: 'https://instagram.com/ouwjoi2027',
-    youtube: 'https://youtube.com/@ouwjoi2027'
+    twitter: 'https://x.com/Owujoi2027',
+    facebook: 'https://facebook.com/Owujoi2027',
+    instagram: 'https://instagram.com/Owujoi2027',
+    youtube: 'https://youtube.com/@Owujoi2027'
   },
   volunteerEndpoint: 'https://formspree.io/f/YOUR_FORM_ID',
-  supportUrl: 'https://bit.ly/Ouwjoi2027'
+  supportUrl: 'https://bit.ly/Owujoi2027'
 }
 
 export const aboutBadges = [
@@ -74,7 +74,7 @@ export const pillars = [
       'Every child in Ado, Okpokwu and Ogbadibo deserves a safe classroom, a trained teacher and a real shot at the future.',
     promises: [
       'Rehabilitate 50 dilapidated primary and secondary schools across the three LGAs.',
-      "Annual Ouwjoi Scholarship covering tuition for 500 indigent students every year.",
+      "Annual Owujoi Scholarship covering tuition for 500 indigent students every year.",
       'Teacher Excellence Awards and welfare top-ups for the 100 best teachers in the constituency.',
       'Free coding, STEM and Idoma-language enrichment programs in 20 model schools.'
     ]
@@ -132,9 +132,9 @@ export const news = [
     date: '2026-04-18',
     category: 'Community',
     tone: 'gold',
-    title: "500 students benefit from Ouwjoi Scholarship pilot",
+    title: "500 students benefit from Owujoi Scholarship pilot",
     excerpt: "Tuition and exam fees were covered for 500 indigent students across the three LGAs in the constituency pilot.",
-    body: `In a landmark demonstration of his campaign's commitment to education, Chief Williams Obeya's team covered tuition and examination fees for 500 indigent students across Ado, Okpokwu and Ogbadibo LGAs.\n\nThe pilot — named the Ouwjoi Scholarship — targeted final-year secondary school students whose families could not afford WAEC and NECO registration fees, as well as first-year university students from the constituency.\n\nBeneficiaries were selected through ward-level committees in partnership with school principals and community leaders, ensuring transparency and fairness in the process.\n\n"Education is not a luxury. Every child in this constituency deserves a chance, regardless of what their parents can afford," said Chief Obeya at the distribution event in Ugbokolo.\n\nIf elected, the full scholarship programme will cover 500 students annually, funded through the constituency's capital project allocation and federal education intervention funds.`
+    body: `In a landmark demonstration of his campaign's commitment to education, Chief Williams Obeya's team covered tuition and examination fees for 500 indigent students across Ado, Okpokwu and Ogbadibo LGAs.\n\nThe pilot — named the Owujoi Scholarship — targeted final-year secondary school students whose families could not afford WAEC and NECO registration fees, as well as first-year university students from the constituency.\n\nBeneficiaries were selected through ward-level committees in partnership with school principals and community leaders, ensuring transparency and fairness in the process.\n\n"Education is not a luxury. Every child in this constituency deserves a chance, regardless of what their parents can afford," said Chief Obeya at the distribution event in Ugbokolo.\n\nIf elected, the full scholarship programme will cover 500 students annually, funded through the constituency's capital project allocation and federal education intervention funds.`
   },
   {
     date: '2026-03-29',
@@ -142,7 +142,7 @@ export const news = [
     tone: 'green',
     title: 'Listening tour reaches all 37 wards',
     excerpt: 'After eight weeks on the road, the campaign has now held listening sessions in every ward across Ado, Okpokwu and Ogbadibo.',
-    body: `After eight weeks and thousands of kilometres on the roads of Benue South, the Ouwjoi campaign completed its historic listening tour — holding community sessions in all 37 wards across Ado, Okpokwu and Ogbadibo LGAs.\n\nThe sessions, which drew farmers, traders, teachers, youth groups, women's cooperatives and traditional rulers, produced a detailed constituency needs assessment that directly shaped Chief Williams Obeya's four-pillar legislative agenda.\n\nTop concerns raised by residents included the poor state of rural roads, lack of functional primary health centres, unemployment among graduates, and the need for a reliable federal representative who attends National Assembly sessions and files bills that benefit the constituency.\n\n"In some wards, no federal representative had visited in four years. We changed that. And when I get to Abuja, I will change it permanently — with quarterly town halls and monthly constituency offices that are actually open," said Chief Obeya.\n\nThe campaign will publish a full Ward Needs Report before the 2027 elections.`
+    body: `After eight weeks and thousands of kilometres on the roads of Benue South, the Owujoi campaign completed its historic listening tour — holding community sessions in all 37 wards across Ado, Okpokwu and Ogbadibo LGAs.\n\nThe sessions, which drew farmers, traders, teachers, youth groups, women's cooperatives and traditional rulers, produced a detailed constituency needs assessment that directly shaped Chief Williams Obeya's four-pillar legislative agenda.\n\nTop concerns raised by residents included the poor state of rural roads, lack of functional primary health centres, unemployment among graduates, and the need for a reliable federal representative who attends National Assembly sessions and files bills that benefit the constituency.\n\n"In some wards, no federal representative had visited in four years. We changed that. And when I get to Abuja, I will change it permanently — with quarterly town halls and monthly constituency offices that are actually open," said Chief Obeya.\n\nThe campaign will publish a full Ward Needs Report before the 2027 elections.`
   },
   {
     date: '2026-03-10',
@@ -150,7 +150,7 @@ export const news = [
     tone: 'gold',
     title: 'Campaign releases detailed healthcare blueprint for the constituency',
     excerpt: 'A functional Primary Health Centre in every ward — 37 PHCs fully equipped and staffed within four years. That is the commitment.',
-    body: `The Ouwjoi campaign has released a detailed healthcare blueprint outlining plans to transform primary healthcare delivery across the Ado / Okpokwu / Ogbadibo Federal Constituency.\n\nThe centrepiece of the plan is a commitment to equip and staff one functional Primary Health Centre (PHC) in every ward — 37 PHCs across the three LGAs — within the first four years in office.\n\nThe blueprint also includes: sponsoring 20,000 vulnerable residents into the NHIA health insurance scheme; quarterly free medical outreach covering maternal care, eye care and non-communicable disease screening; and a constituency ambulance network with at least one GPS-tracked vehicle per LGA available 24 hours a day.\n\n"The data is damning. Maternal mortality in our constituency is preventable. Child deaths from treatable conditions are preventable. We will fix this through the federal budget — because that is what a representative is there to do," said Chief Obeya.`
+    body: `The Owujoi campaign has released a detailed healthcare blueprint outlining plans to transform primary healthcare delivery across the Ado / Okpokwu / Ogbadibo Federal Constituency.\n\nThe centrepiece of the plan is a commitment to equip and staff one functional Primary Health Centre (PHC) in every ward — 37 PHCs across the three LGAs — within the first four years in office.\n\nThe blueprint also includes: sponsoring 20,000 vulnerable residents into the NHIA health insurance scheme; quarterly free medical outreach covering maternal care, eye care and non-communicable disease screening; and a constituency ambulance network with at least one GPS-tracked vehicle per LGA available 24 hours a day.\n\n"The data is damning. Maternal mortality in our constituency is preventable. Child deaths from treatable conditions are preventable. We will fix this through the federal budget — because that is what a representative is there to do," said Chief Obeya.`
   },
   {
     date: '2026-02-20',
@@ -158,7 +158,7 @@ export const news = [
     tone: 'green',
     title: 'Over 2,000 young people attend Okpokwu youth summit',
     excerpt: 'The constituency youth summit brought together students, entrepreneurs and job-seekers for a frank conversation on the future of Benue South.',
-    body: `More than 2,000 young people from across Okpokwu, Ado and Ogbadibo converged on Ugbokolo for the Ouwjoi Youth Summit — the largest political youth engagement event in the constituency in recent memory.\n\nPanels covered skills acquisition, federal job creation programmes, the NDE and ITF apprenticeship schemes, and the campaign's proposed Benue South Skills & Innovation Hub.\n\nChief Williams Obeya, who spent over three hours in direct Q&A with attendees, challenged young people to hold every elected representative accountable: "Do not vote for a face. Vote for a plan. And when the plan is not delivered, return to the streets and demand answers."\n\nThe summit produced a Youth Charter — a set of ten demands from Benue South youth to their next federal representative — which the campaign has formally adopted as part of its manifesto.\n\nRegistrations for the youth volunteer network grew by 800 sign-ups on the day of the event.`
+    body: `More than 2,000 young people from across Okpokwu, Ado and Ogbadibo converged on Ugbokolo for the Owujoi Youth Summit — the largest political youth engagement event in the constituency in recent memory.\n\nPanels covered skills acquisition, federal job creation programmes, the NDE and ITF apprenticeship schemes, and the campaign's proposed Benue South Skills & Innovation Hub.\n\nChief Williams Obeya, who spent over three hours in direct Q&A with attendees, challenged young people to hold every elected representative accountable: "Do not vote for a face. Vote for a plan. And when the plan is not delivered, return to the streets and demand answers."\n\nThe summit produced a Youth Charter — a set of ten demands from Benue South youth to their next federal representative — which the campaign has formally adopted as part of its manifesto.\n\nRegistrations for the youth volunteer network grew by 800 sign-ups on the day of the event.`
   },
   {
     date: '2026-02-05',
@@ -166,7 +166,7 @@ export const news = [
     tone: 'gold',
     title: 'Campaign flags dangerous state of Ogbadibo road network',
     excerpt: 'A report submitted to the Federal Roads Maintenance Agency highlights five critical road corridors in urgent need of rehabilitation.',
-    body: `The Ouwjoi campaign has formally submitted a constituency infrastructure dossier to the Federal Roads Maintenance Agency (FERMA) and the Ministry of Works, documenting the dangerous state of five critical road corridors in Ogbadibo and Ado LGAs.\n\nThe dossier — compiled with photographic evidence from ward-level field teams — highlights collapsed bridges, erosion-damaged surfaces and communities cut off for months during the rainy season.\n\n"Roads are not cosmetic. When a road collapses, a farmer cannot take his yams to market. A pregnant woman cannot reach the clinic. A child cannot get to school. This is a federal responsibility and I will not rest in Abuja until these roads are fixed," said Chief Obeya.\n\nThe campaign has also pledged an oversight push for the rehabilitation of the Otukpo–Ugbokolo–Ogbadibo road corridor, which has been allocated federal funds three times in the past decade without completion.\n\nA public infrastructure tracker will be launched on the campaign website showing the status of each project commitment.`
+    body: `The Owujoi campaign has formally submitted a constituency infrastructure dossier to the Federal Roads Maintenance Agency (FERMA) and the Ministry of Works, documenting the dangerous state of five critical road corridors in Ogbadibo and Ado LGAs.\n\nThe dossier — compiled with photographic evidence from ward-level field teams — highlights collapsed bridges, erosion-damaged surfaces and communities cut off for months during the rainy season.\n\n"Roads are not cosmetic. When a road collapses, a farmer cannot take his yams to market. A pregnant woman cannot reach the clinic. A child cannot get to school. This is a federal responsibility and I will not rest in Abuja until these roads are fixed," said Chief Obeya.\n\nThe campaign has also pledged an oversight push for the rehabilitation of the Otukpo–Ugbokolo–Ogbadibo road corridor, which has been allocated federal funds three times in the past decade without completion.\n\nA public infrastructure tracker will be launched on the campaign website showing the status of each project commitment.`
   }
 ]
 
