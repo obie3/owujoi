@@ -1,0 +1,72 @@
+import Icon from './Icon.jsx'
+import { candidate, aboutBadges } from '../data/site.js'
+
+export default function About() {
+  return (
+    <section id="about" className="section bg-apc-dark-card">
+      <div className="container-x grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        {/* Portrait column */}
+        <div className="lg:col-span-5 reveal">
+          <div className="relative">
+            <div className="absolute -inset-4 rounded-3xl bg-apc-green/10 blur-3xl" aria-hidden="true" />
+            <div className="relative aspect-[4/5] rounded-3xl overflow-hidden ring-1 ring-white/[0.08] bg-white">
+              <img
+                src="/portrait.png"
+                alt={candidate.name}
+                className="absolute inset-0 w-full h-full object-cover object-top"
+              />
+              {/* Bottom fade to blend into section */}
+              <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-apc-dark-card to-transparent pointer-events-none" />
+            </div>
+
+            {/* Quote card */}
+            <div className="absolute -bottom-6 left-6 right-6 sm:left-10 sm:right-10 bg-apc-dark/90 backdrop-blur rounded-2xl p-5 ring-1 ring-white/10">
+              <p className="font-display italic text-white/90 text-lg leading-snug">
+                "Between tradition and innovation."
+              </p>
+              <p className="mt-2 text-xs uppercase tracking-[0.2em] text-apc-gold font-bold">— {candidate.shortName}</p>
+            </div>
+          </div>
+        </div>
+
+        {/* Bio column */}
+        <div className="lg:col-span-7 reveal">
+          <div className="flex items-center gap-3 mb-5">
+            <img src="/apc-logo.jpeg" alt="APC Logo" className="hidden sm:block w-12 h-12 rounded-lg object-cover ring-1 ring-white/10" />
+            <span className="eyebrow-light">About the Candidate</span>
+          </div>
+          <h2 className="section-title-light mt-3">Philanthropist.<br className="hidden sm:block" /> Community Leader.<br className="hidden sm:block" /> Servant of Benue South.</h2>
+
+          <div className="mt-7 space-y-5 text-white/70 leading-relaxed text-[17px]">
+            <p>
+              <span className="font-semibold text-white">{candidate.name}</span> is a Nigerian philanthropist, community leader and politician aspiring to represent the <span className="text-white/90">Ado / Okpokwu / Ogbadibo Federal Constituency</span> in the House of Representatives under the All Progressives Congress (APC) in the 2027 elections.
+            </p>
+            <p>
+              A doctorate holder and founder of the <span className="text-white/90">Williams Obande Foundation (WOF)</span>, he has dedicated his life to uplifting the Idoma community of Benue State through health, education and economic empowerment initiatives. His record of service and his deep roots in the constituency make him the voice Benue South has long deserved.
+            </p>
+          </div>
+
+          {/* Badges */}
+          <div className="mt-9 grid sm:grid-cols-2 gap-4">
+            {aboutBadges.map((b) => (
+              <div key={b.title} className="flex items-start gap-4 p-5 rounded-2xl bg-white/[0.04] ring-1 ring-white/[0.07] hover:ring-apc-green/30 transition">
+                <span className="w-1.5 h-10 rounded-full bg-apc-gold shrink-0 mt-1" />
+                <div>
+                  <h4 className="font-display font-bold text-white text-lg">{b.title}</h4>
+                  <p className="mt-1 text-sm text-white/60 leading-relaxed">{b.body}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-9 flex flex-wrap gap-3">
+            <a href="/manifesto.pdf" className="btn-primary">
+              Download Full Profile <Icon name="arrowRight" className="w-4 h-4" />
+            </a>
+            <a href="#mandate" className="btn-outline">The Mandate</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
